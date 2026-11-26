@@ -210,7 +210,7 @@ unzip -d
 
 例如crontab -e
 ```conf
-0 4 * * * docker restart cs2-dedicated
+0 4 * * * /usr/bin/docker restart cs2-dedicated
 ```
 每天凌晨四点就会重启了
 
